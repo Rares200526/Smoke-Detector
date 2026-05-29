@@ -1,0 +1,102 @@
+\t (00:00:03) allegro 17.2 S025 Windows SPB 64-bit Edition
+\t (00:00:03)     Journal start - Thu May 28 21:20:16 2026
+\t (00:00:03)         Host=RARES User=rares Pid=26856 CPUs=20
+\t (00:00:03) CmdLine= D:\TCAD\tools\bin\allegro.exe
+\t (00:00:03) 
+   (00:00:03) Loading axlcore.cxt 
+\t (00:00:03) Opening existing design...
+\d (00:00:05) Design opened: D:/Echipa14/SMOKE_DETECTOR.brd
+\i (00:00:05) trapsize 12063
+\t (00:00:05) Grids are drawn 200.00, 200.00 apart for enhanced viewability.
+\i (00:00:05) trapsize 12579
+\t (00:00:05) Grids are drawn 200.00, 200.00 apart for enhanced viewability.
+\i (00:00:05) trapsize 12579
+\i (00:00:06) etchedit 
+\i (00:00:08) color192 
+\i (00:00:08) etchedit 
+\i (00:00:11) QtSignal CVDLayerContainer CVDVisibilityOn clicked
+\i (00:00:14) QtSignal ColorVisibilityDialog CVDOkButton clicked
+\i (00:00:15) zoom in 1 
+\i (00:00:15) setwindow pcb
+\i (00:00:15) zoom in 4682.39 4886.79
+\t (00:00:15) Grids are drawn 100.00, 100.00 apart for enhanced viewability.
+\i (00:00:15) trapsize 6289
+\i (00:00:15) zoom in 1 
+\i (00:00:15) setwindow pcb
+\i (00:00:15) zoom in 2783.02 4886.79
+\t (00:00:15) Grids are drawn 50.00, 50.00 apart for enhanced viewability.
+\i (00:00:15) trapsize 3145
+\i (00:00:18) zoom out 1 
+\i (00:00:18) setwindow pcb
+\i (00:00:18) zoom out 3097.49 5408.81
+\t (00:00:18) Grids are drawn 100.00, 100.00 apart for enhanced viewability.
+\i (00:00:18) trapsize 6289
+\i (00:00:19) zoom out 1 
+\i (00:00:19) setwindow pcb
+\i (00:00:19) zoom out 3411.95 6226.42
+\t (00:00:19) Grids are drawn 200.00, 200.00 apart for enhanced viewability.
+\i (00:00:19) trapsize 12579
+\i (00:00:19) zoom in 1 
+\i (00:00:19) setwindow pcb
+\i (00:00:19) zoom in 6066.04 10320.75
+\t (00:00:19) Grids are drawn 100.00, 100.00 apart for enhanced viewability.
+\i (00:00:19) trapsize 6289
+\i (00:00:58) shadow toggle 
+\i (00:00:59) shadow toggle 
+\i (00:01:00) shadow toggle 
+\i (00:01:01) shadow toggle 
+\i (00:01:02) color192 
+\i (00:01:02) etchedit 
+\i (00:01:05) QtSignal CVDLayerContainer CVDVisibilityOn clicked
+\i (00:01:08) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Geometry
+\i (00:01:09) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Components
+\i (00:01:10) QtSignal CVDLayerContainer CVDVisibilityOn clicked
+\i (00:01:11) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Manufacturing
+\i (00:01:12) QtSignal CVDLayerContainer CVDVisibilityOn clicked
+\i (00:01:12) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged "Drawing format"
+\i (00:01:13) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged "Bond wire profiles"
+\i (00:01:13) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged "Rigid flex"
+\i (00:01:14) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged "Surface finishes"
+\i (00:01:15) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged "Bond wire profiles"
+\i (00:01:15) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Components
+\i (00:01:16) QtSignal CVDLayerContainer CVDVisibilityOn clicked
+\i (00:01:18) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Geometry
+\i (00:01:19) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Areas
+\i (00:01:21) QtSignal CVDLayerContainer CVDVisibilityOn clicked
+\i (00:01:24) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Stack-Up
+\i (00:01:25) QtSignal CVDLayerSplitter CVDLayerTable allButtonClicked
+\i (00:01:26) QtSignal CVDLayerSplitter CVDLayerTable allButtonClicked
+\i (00:01:32) undo 
+\i (00:01:32) etchedit 
+\i (00:01:32) undo 
+\i (00:01:32) etchedit 
+\i (00:01:33) undo 
+\i (00:01:33) etchedit 
+\i (00:01:33) undo 
+\i (00:01:33) etchedit 
+\i (00:01:33) undo 
+\i (00:01:33) etchedit 
+\i (00:01:34) undo 
+\i (00:01:34) etchedit 
+\i (00:01:34) undo 
+\i (00:01:34) etchedit 
+\i (00:01:34) undo 
+\i (00:01:34) etchedit 
+\i (00:01:34) undo 
+\i (00:01:34) etchedit 
+\i (00:01:34) undo 
+\i (00:01:34) etchedit 
+\i (00:01:35) undo 
+\i (00:01:35) etchedit 
+\i (00:01:35) undo 
+\i (00:01:35) etchedit 
+\i (00:01:36) undo 
+\i (00:01:36) etchedit 
+\i (00:01:36) undo 
+\i (00:01:36) etchedit 
+\i (00:01:36) undo 
+\i (00:01:36) etchedit 
+\i (01:22:47) exit 
+\e (01:22:47) Do you want to save the changes you made to SMOKE_DETECTOR.brd?
+\i (01:22:48) fillin no 
+\t (01:22:48)     Journal end - Thu May 28 22:43:01 2026

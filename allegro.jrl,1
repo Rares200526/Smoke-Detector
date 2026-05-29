@@ -1,0 +1,136 @@
+\t (00:00:06) allegro 17.2 S025 Windows SPB 64-bit Edition
+\t (00:00:06)     Journal start - Thu May 28 21:00:51 2026
+\t (00:00:06)         Host=RARES User=rares Pid=31464 CPUs=20
+\t (00:00:06) CmdLine= D:\TCAD\tools\bin\allegro.exe
+\t (00:00:06) 
+   (00:00:06) Loading axlcore.cxt 
+\t (00:00:07) Opening existing design...
+\d (00:00:07) Design opened: D:/Echipa14/SMOKE_DETECTOR.brd
+\i (00:00:07) trapsize 12063
+\t (00:00:07) Grids are drawn 200.00, 200.00 apart for enhanced viewability.
+\i (00:00:07) trapsize 12579
+\t (00:00:07) Grids are drawn 200.00, 200.00 apart for enhanced viewability.
+\i (00:00:07) trapsize 12579
+\i (00:00:08) etchedit 
+\i (00:00:09) zoom in 1 
+\i (00:00:09) setwindow pcb
+\i (00:00:09) zoom in 2820.75 9591.19
+\t (00:00:09) Grids are drawn 100.00, 100.00 apart for enhanced viewability.
+\i (00:00:09) trapsize 6289
+\i (00:00:10) zoom in 1 
+\i (00:00:10) setwindow pcb
+\i (00:00:10) zoom in 2481.14 9792.45
+\t (00:00:10) Grids are drawn 50.00, 50.00 apart for enhanced viewability.
+\i (00:00:10) trapsize 3145
+\i (00:00:10) zoom in 1 
+\i (00:00:10) setwindow pcb
+\i (00:00:10) zoom in 2606.93 9823.90
+\i (00:00:10) trapsize 1572
+\i (00:00:12) zoom out 1 
+\i (00:00:12) setwindow pcb
+\i (00:00:12) zoom out 2606.93 9823.91
+\i (00:00:12) trapsize 3145
+\i (00:00:12) zoom out 1 
+\i (00:00:12) setwindow pcb
+\i (00:00:12) zoom out 2606.93 9823.90
+\t (00:00:12) Grids are drawn 100.00, 100.00 apart for enhanced viewability.
+\i (00:00:12) trapsize 6289
+\i (00:00:12) zoom out 1 
+\i (00:00:12) setwindow pcb
+\i (00:00:12) zoom out 2606.92 9823.91
+\t (00:00:12) Grids are drawn 200.00, 200.00 apart for enhanced viewability.
+\i (00:00:12) trapsize 12579
+\i (00:00:17) open 
+\i (00:00:20) fillin "SMOKE_DETECTOR.brd"
+\t (00:00:20) Opening existing design...
+\t (00:00:20) Grids are drawn 200.00, 200.00 apart for enhanced viewability.
+\i (00:00:20) trapsize 14306
+\d (00:00:20) Design opened: D:/Echipa14/SMOKE_DETECTOR.brd
+\i (00:00:20) etchedit 
+\i (00:00:25) zoom in 1 
+\i (00:00:25) setwindow pcb
+\i (00:00:25) zoom in 3362.66 8791.13
+\t (00:00:25) Grids are drawn 100.00, 100.00 apart for enhanced viewability.
+\i (00:00:25) trapsize 7153
+\i (00:00:25) zoom in 1 
+\i (00:00:25) setwindow pcb
+\i (00:00:25) zoom in 1431.33 8791.13
+\t (00:00:25) Grids are drawn 50.00, 50.00 apart for enhanced viewability.
+\i (00:00:25) trapsize 3577
+\i (00:00:26) zoom out 1 
+\i (00:00:26) setwindow pcb
+\i (00:00:26) zoom out 1431.34 8791.13
+\t (00:00:26) Grids are drawn 100.00, 100.00 apart for enhanced viewability.
+\i (00:00:26) trapsize 7153
+\i (00:00:27) zoom out 1 
+\i (00:00:27) setwindow pcb
+\i (00:00:27) zoom out 1431.33 8791.13
+\t (00:00:27) Grids are drawn 200.00, 200.00 apart for enhanced viewability.
+\i (00:00:27) trapsize 14306
+\i (00:00:28) zoom in 1 
+\i (00:00:28) setwindow pcb
+\i (00:00:28) zoom in 2847.64 11309.01
+\t (00:00:28) Grids are drawn 100.00, 100.00 apart for enhanced viewability.
+\i (00:00:28) trapsize 7153
+\i (00:00:37) color192 
+\i (00:00:37) etchedit 
+\i (00:00:40) QtSignal CVDLayerContainer CVDVisibilityOn clicked
+\i (00:00:42) QtSignal CVDLayerContainer CVDVisibilityOff clicked
+\i (00:00:43) QtSignal CVDLayerContainer CVDVisibilityOn clicked
+\i (00:00:46) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Stack-Up
+\i (00:00:47) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Areas
+\i (00:00:49) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Geometry
+\i (00:00:50) QtSignal CVDLayerContainer CVDVisibilityOn clicked
+\i (00:00:51) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Components
+\i (00:00:52) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Manufacturing
+\i (00:00:52) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged "Rigid flex"
+\i (00:00:53) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged "Bond wire profiles"
+\i (00:00:54) QtSignal CVDLayerSplitter CVDLayersTree itemSelectionChanged Areas
+\i (00:00:55) QtSignal ColorVisibilityDialog CVDTabs currentChanged Nets
+\i (00:00:57) QtSignal ColorVisibilityDialog CVDTabs currentChanged Display
+\i (00:00:58) QtSignal ColorVisibilityDialog CVDTabs currentChanged Favorites
+\i (00:00:58) QtSignal Classes CVDVisibleClassSelector currentRowChanged 0
+\i (00:00:58) QtSignal ColorVisibilityDialog CVDTabs currentChanged "Visibility Pane"
+\i (00:01:04) open 
+\i (00:01:08) fillin "SMOKE_DETECTOR.brd"
+\t (00:01:08) Opening existing design...
+\t (00:01:08) Grids are drawn 200.00, 200.00 apart for enhanced viewability.
+\i (00:01:08) trapsize 14306
+\d (00:01:08) Design opened: D:/Echipa14/SMOKE_DETECTOR.brd
+\i (00:01:08) etchedit 
+\i (00:01:11) open 
+\i (00:01:13) fillin "TIE_L4-PP_PCB.brd"
+\t (00:01:13) Opening existing design...
+\i (00:01:17) fillin yes 
+\w (00:01:17)  Design outline not created.
+\i (00:01:17) trapsize 169
+\d (00:01:17) Design opened: D:/Echipa14/TIE_L4-PP_PCB.brd
+\i (00:01:17) etchedit 
+\i (00:01:18) zoom out 1 
+\i (00:01:18) setwindow pcb
+\i (00:01:18) zoom out -587.0 1079.6
+\i (00:01:18) trapsize 338
+\i (00:01:21) open 
+\i (00:01:23) fillin "SMOKE_DETECTOR.brd"
+\t (00:01:23) Opening existing design...
+\t (00:01:23) Grids are drawn 200.00, 200.00 apart for enhanced viewability.
+\i (00:01:23) trapsize 14306
+\d (00:01:23) Design opened: D:/Echipa14/SMOKE_DETECTOR.brd
+\i (00:01:23) etchedit 
+\i (00:01:25) color192 
+\i (00:01:25) etchedit 
+\i (00:01:29) QtSignal CVDLayerContainer CVDVisibilityOn clicked
+\i (00:01:37) QtSignal CVDLayerContainer CVDVisibilityOff clicked
+\i (00:01:37) QtSignal CVDLayerContainer CVDVisibilityOn clicked
+\i (00:01:39) zoom in 1 
+\i (00:01:40) setwindow pcb
+\i (00:01:40) zoom in 1560.09 10164.52
+\t (00:01:40) Grids are drawn 100.00, 100.00 apart for enhanced viewability.
+\i (00:01:40) trapsize 7153
+\i (00:01:40) zoom in 1 
+\i (00:01:40) setwindow pcb
+\i (00:01:40) zoom in 530.04 10164.52
+\t (00:01:40) Grids are drawn 50.00, 50.00 apart for enhanced viewability.
+\i (00:01:40) trapsize 3577
+\i (00:15:42) exit 
+\t (00:15:42)     Journal end - Thu May 28 21:16:27 2026
